@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Vite
+.vite/
+
+# Logs
+*.log
+
+# Python
+venv/
+.venv/
+ml-service/venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+
+node_modules/
+dist/
+.vite/
+.env
+.DS_Store
